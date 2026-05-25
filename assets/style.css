@@ -1,0 +1,162 @@
+/* ===== Global ===== */
+.stApp {
+    background: linear-gradient(135deg, #f5f7fa 0%, #e4e9f2 100%);
+}
+
+/* ===== Sidebar ===== */
+[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+}
+
+[data-testid="stSidebar"] .stMarkdown p,
+[data-testid="stSidebar"] .stMarkdown li,
+[data-testid="stSidebar"] label {
+    color: #e0e0e0 !important;
+}
+
+[data-testid="stSidebar"] .stMarkdown h1,
+[data-testid="stSidebar"] .stMarkdown h2,
+[data-testid="stSidebar"] .stMarkdown h3 {
+    color: #00d2ff !important;
+}
+
+/* ===== Cards ===== */
+.feature-card {
+    background: white;
+    border-radius: 16px;
+    padding: 24px;
+    margin: 12px 0;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+    border-left: 4px solid #00d2ff;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.feature-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+}
+
+.feature-card h3 {
+    color: #1a1a2e;
+    margin-bottom: 8px;
+}
+
+.feature-card p {
+    color: #666;
+    font-size: 14px;
+}
+
+/* ===== Metric Cards ===== */
+.metric-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 12px;
+    padding: 20px;
+    color: white;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.metric-card h2 {
+    font-size: 32px;
+    margin: 0;
+    color: white;
+}
+
+.metric-card p {
+    font-size: 14px;
+    opacity: 0.9;
+    margin: 4px 0 0 0;
+}
+
+/* ===== Chat Messages ===== */
+.chat-user {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 16px 16px 4px 16px;
+    padding: 12px 16px;
+    margin: 8px 0;
+}
+
+.chat-assistant {
+    background: white;
+    color: #333;
+    border-radius: 16px 16px 16px 4px;
+    padding: 12px 16px;
+    margin: 8px 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e8e8e8;
+}
+
+/* ===== Upload Zone ===== */
+.upload-zone {
+    border: 2px dashed #667eea;
+    border-radius: 16px;
+    padding: 40px;
+    text-align: center;
+    background: rgba(102, 126, 234, 0.03);
+    transition: background 0.2s;
+}
+
+.upload-zone:hover {
+    background: rgba(102, 126, 234, 0.08);
+}
+
+/* ===== Tag ===== */
+.tag {
+    display: inline-block;
+    background: #e8f4f8;
+    color: #0f3460;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin: 4px;
+}
+
+/* ===== Source Box ===== */
+.source-box {
+    background: #f8f9fa;
+    border-left: 3px solid #667eea;
+    padding: 12px 16px;
+    margin: 8px 0;
+    border-radius: 0 8px 8px 0;
+    font-size: 13px;
+    color: #555;
+}
+
+/* ===== Hero Section ===== */
+.hero {
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    border-radius: 20px;
+    color: white;
+    margin-bottom: 30px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 12px;
+    background: linear-gradient(90deg, #00d2ff, #3a7bd5);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero p {
+    font-size: 18px;
+    opacity: 0.85;
+}
+
+/* ===== Streamlit Override ===== */
+.stButton > button {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 24px;
+    font-weight: 600;
+    transition: opacity 0.2s;
+}
+
+.stButton > button:hover {
+    opacity: 0.9;
+}
